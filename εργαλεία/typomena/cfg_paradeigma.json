@@ -1,0 +1,10 @@
+{
+ "pdf": "C:/diadromi/pros/to/arxeio.pdf",
+ "work": "w_kommati",
+ "sections": [
+  {"start": [125, 560], "end": [127, 410], "title": "Τίτλος πρώτου κομματιού", "composer": "", "modeKey": 400, "startNote": "Thi"},
+  {"start": [133, 632], "end": [136, 312], "title": "Τίτλος δεύτερου", "composer": ""}
+ ],
+ "rubrics": [],
+ "outputs": [{"file": "Όνομα αρχείου.byzx", "sections": [0, 1]}]
+}

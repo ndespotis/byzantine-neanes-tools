@@ -1,0 +1,6 @@
+pymupdf>=1.25
+pikepdf
+pillow
+numpy
+opencv-python
+scikit-learn
